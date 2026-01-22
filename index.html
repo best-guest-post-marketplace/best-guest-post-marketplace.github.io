@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Guest Post Marketplace</title>
+  <meta name="description" content="Buy and sell high-quality guest posts from real websites. Fast delivery, verified publishers, and secure payments." />
+
+  <style>
+    :root{
+      --bg:#0b0f1a;
+      --card:#121a2b;
+      --primary:#5b8cff;
+      --accent:#22e6a7;
+      --text:#e8ecf4;
+      --muted:#a7b0c3;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto}
+    body{background:linear-gradient(180deg,#060913,#0b0f1a);color:var(--text)}
+    a{text-decoration:none;color:inherit}
+
+    header{
+      position:sticky;top:0;z-index:10;
+      background:rgba(6,9,19,.8);backdrop-filter:blur(10px);
+      border-bottom:1px solid rgba(255,255,255,.06)
+    }
+    .nav{
+      max-width:1200px;margin:auto;padding:14px 20px;
+      display:flex;align-items:center;justify-content:space-between
+    }
+    .logo{font-weight:800;letter-spacing:.3px}
+    .logo span{color:var(--accent)}
+    .nav a{margin-left:18px;color:var(--muted)}
+    .btn{
+      background:linear-gradient(135deg,var(--primary),var(--accent));
+      padding:10px 16px;border-radius:10px;color:#041014;font-weight:700
+    }
+
+    .hero{
+      max-width:1200px;margin:60px auto;padding:0 20px;
+      display:grid;grid-template-columns:1.2fr .8fr;gap:40px
+    }
+    .hero h1{font-size:clamp(32px,4vw,52px);line-height:1.1}
+    .hero p{color:var(--muted);margin:18px 0 26px}
+    .search-box{
+      background:var(--card);padding:14px;border-radius:14px;
+      display:flex;gap:10px
+    }
+    .search-box input,select{
+      flex:1;background:#0b1222;border:1px solid rgba(255,255,255,.08);
+      color:var(--text);padding:12px;border-radius:10px
+    }
+    .search-box button{border:none;cursor:pointer}
+
+    .stats{
+      display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px
+    }
+    .stat{background:var(--card);padding:18px;border-radius:14px;text-align:center}
+    .stat strong{font-size:22px;color:var(--accent)}
+
+    .card-grid{
+      max-width:1200px;margin:40px auto;padding:0 20px;
+      display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px
+    }
+    .site-card{
+      background:linear-gradient(180deg,#111a2d,#0e1526);
+      border:1px solid rgba(255,255,255,.06);
+      padding:18px;border-radius:16px;transition:.25s
+    }
+    .site-card:hover{transform:translateY(-6px);border-color:rgba(91,140,255,.5)}
+    .tag{display:inline-block;background:#0b1222;padding:6px 10px;border-radius:20px;font-size:12px;color:var(--accent)}
+    .price{font-weight:800;font-size:20px;margin-top:8px}
+    .metrics{display:flex;justify-content:space-between;margin:12px 0;color:var(--muted);font-size:13px}
+
+    .features{
+      max-width:1200px;margin:80px auto;padding:0 20px;
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px
+    }
+    .feature{background:var(--card);padding:24px;border-radius:18px}
+    .feature h3{margin:10px 0}
+    .icon{
+      width:42px;height:42px;border-radius:12px;
+      background:linear-gradient(135deg,var(--primary),var(--accent));
+      display:grid;place-items:center;color:#021015;font-weight:900
+    }
+
+    .cta{
+      max-width:1200px;margin:80px auto 40px;padding:40px 20px;
+      background:linear-gradient(135deg,#1a2b55,#0f1b33);
+      border-radius:24px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between
+    }
+
+    footer{
+      border-top:1px solid rgba(255,255,255,.06);
+      padding:24px;text-align:center;color:var(--muted)
+    }
+
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">Guest<span>Market</span></div>
+    <nav>
+      <a href="#">Marketplace</a>
+      <a href="#">Publishers</a>
+      <a href="#">How it Works</a>
+      <a href="#" class="btn">Start Selling</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Best Guest Post Marketplace for Real SEO Growth</h1>
+    <p>Buy high-authority guest posts from verified websites. No PBNs. No spam. Only real traffic and real rankings.</p>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search niche or keyword" />
+      <select>
+        <option>All Niches</option>
+        <option>Tech</option>
+        <option>Business</option>
+        <option>Health</option>
+        <option>Finance</option>
+      </select>
+      <button class="btn">Search</button>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><strong>12,500+</strong><div>Websites</div></div>
+      <div class="stat"><strong>98%</strong><div>Delivery Rate</div></div>
+      <div class="stat"><strong>24h</strong><div>Avg Approval</div></div>
+    </div>
+  </div>
+
+  <div class="site-card">
+    <span class="tag">Featured Publisher</span>
+    <h3 style="margin:10px 0">TechInsightsBlog.com</h3>
+    <div class="metrics">
+      <span>DA 72</span><span>Traffic 180k</span>
+    </div>
+    <p style="color:var(--muted);font-size:14px">
+      High-authority technology blog accepting do-follow guest posts with permanent links.
+    </p>
+    <div class="price">$85</div>
+    <a class="btn" style="display:inline-block;margin-top:14px">Order Now</a>
+  </div>
+</section>
+
+<section class="card-grid" id="marketplace"></section>
+
+<section class="features">
+  <div class="feature">
+    <div class="icon">✓</div>
+    <h3>Verified Sites Only</h3>
+    <p>No fake metrics or link farms. Every publisher is manually reviewed.</p>
+  </div>
+  <div class="feature">
+    <div class="icon">⚡</div>
+    <h3>Fast Publishing</h3>
+    <p>Most posts go live within 2–5 business days.</p>
+  </div>
+  <div class="feature">
+    <div class="icon">🔒</div>
+    <h3>Secure Escrow</h3>
+    <p>Payment released only after your link is live.</p>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Own a Website? Start Earning From Guest Posts</h2>
+  <a class="btn">Become a Publisher</a>
+</section>
+
+<footer>
+  © 2026 GuestMarket — Best Guest Post Marketplace
+</footer>
+
+<script>
+const data = [
+  {site:"HealthProDaily.com", niche:"Health", da:68, traffic:"95k", price:70},
+  {site:"FinanceScope.net", niche:"Finance", da:75, traffic:"210k", price:110},
+  {site:"StartupGrowth.io", niche:"Business", da:61, traffic:"60k", price:55},
+  {site:"CryptoTrendz.org", niche:"Crypto", da:66, traffic:"120k", price:80},
+  {site:"DesignWire.co", niche:"Design", da:59, traffic:"48k", price:45},
+  {site:"TravelVista.com", niche:"Travel", da:71, traffic:"170k", price:95}
+];
+
+const wrap = document.getElementById("marketplace");
+
+wrap.innerHTML = data.map(d => `
+  <div class="site-card">
+    <span class="tag">${d.niche}</span>
+    <h3 style="margin:10px 0">${d.site}</h3>
+    <div class="metrics">
+      <span>DA ${d.da}</span><span>Traffic ${d.traffic}</span>
+    </div>
+    <p style="color:var(--muted);font-size:14px">
+      Trusted website in ${d.niche} niche with permanent do-follow backlinks.
+    </p>
+    <div class="price">$${d.price}</div>
+    <a class="btn" style="display:inline-block;margin-top:14px">Buy Post</a>
+  </div>
+`).join("");
+</script>
+
+</body>
+</html>
